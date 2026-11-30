@@ -12,7 +12,7 @@ dependencies:
   #Optional dependencies only required for some notebooks:
   - spglib
   - ase
-  - gemmi
+  - gemmi  #only if NCrystal <= 4.4.6
   - pandas
   - tqdm
   - endf-parserpy
